@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `How ${site.name} handles the information you share through this website and its enquiry form.`,
+  description: `How ${site.name} handles the information you share when you contact us through this website.`,
   alternates: {
     canonical: "/privacy",
   },
@@ -29,33 +29,34 @@ export default function PrivacyPage() {
             <section aria-labelledby="privacy-collect">
               <h2 id="privacy-collect">What we collect</h2>
               <p>
-                When you send an enquiry through this website, we collect the details you choose to provide: your name,
-                business name, email address, phone or WhatsApp number, business type, the area where you need help, and
-                your description of the challenge.
+                This website does not currently include an enquiry form. If you contact us directly by WhatsApp or
+                email, we receive the details you choose to share, such as your name, contact details, business name
+                and a description of what you need.
               </p>
             </section>
 
             <section aria-labelledby="privacy-use">
               <h2 id="privacy-use">How we use it</h2>
               <p>
-                We use your enquiry details to understand your request, respond to you and, if appropriate, discuss a
-                practical solution for your business. We do not sell your information or use it for unrelated marketing.
+                We use the information you share to understand your request, respond to you and, if appropriate,
+                discuss a practical solution for your business. We do not sell your information or use it for
+                unrelated marketing.
               </p>
             </section>
 
             <section aria-labelledby="privacy-channels">
               <h2 id="privacy-channels">WhatsApp and third-party services</h2>
               <p>
-                If you choose to contact us through WhatsApp, your message is handled through WhatsApp&apos;s platform
-                and is subject to its own privacy terms. If email delivery is configured for the enquiry form, your
-                details are transmitted through our email provider solely to deliver the enquiry to us.
+                If you contact us through WhatsApp, your message is handled through WhatsApp&apos;s platform and is
+                subject to its own privacy terms. If you email us, your message is handled through our email provider
+                so we can read and respond to it.
               </p>
             </section>
 
             <section aria-labelledby="privacy-retention">
               <h2 id="privacy-retention">Retention and security</h2>
               <p>
-                We keep enquiry information only for as long as needed to respond and manage the conversation or
+                We keep the information you share only for as long as needed to respond and manage the conversation or
                 engagement. We take reasonable steps to protect the information we hold, but no online transmission is
                 completely secure.
               </p>

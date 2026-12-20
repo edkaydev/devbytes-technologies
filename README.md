@@ -12,7 +12,6 @@ Marketing website for **OneShift Agency** — a business solutions agency helpin
 - Tailwind CSS v4 foundation with the custom design system in `app/globals.css`
 - Lucide icons
 - No database or CMS
-- Optional Resend email integration for the enquiry form
 
 ## Run locally
 
@@ -40,13 +39,11 @@ npm run typecheck  # TypeScript check
 - `app/projects/[slug]/page.tsx` — individual case-study pages (static params from project data)
 - `app/projects/[slug]/opengraph-image.tsx` — per-project generated Open Graph image
 - `app/privacy/page.tsx` — privacy policy
-- `app/api/enquiry/route.ts` — enquiry form endpoint (validation, rate limit, optional Resend delivery)
 - `app/layout.tsx` — metadata, viewport and root layout
-- `app/opengraph-image.tsx`, `app/twitter-image.tsx` — generated social preview images
 - `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` — SEO and web manifest routes
 - `components/` — section components and small client islands
   - Server sections: header, hero, problem, solutions, connected, industries, concepts, approach, about, shift band, FAQ, contact, footer
-  - Client islands: mobile menu, solutions tabs, connected workflow, enquiry form
+  - Client islands: mobile menu, solutions tabs, connected workflow, horizontal scroll
 - `components/concept-mockup.tsx` — CSS/HTML concept demonstrations (illustrative only)
 - `components/project-card.tsx`, `projects-explorer.tsx`, `project-visual.tsx`, `project-gallery.tsx`, `project-timeline.tsx`, `project-cta.tsx` — reusable project UI
 - `components/concept-diagram.tsx`, `not-found-content.tsx` — shared illustrative/404 components
@@ -86,30 +83,18 @@ Project content lives in `lib/projects.ts`, separate from presentation component
 - The only verified direct contact detail currently is the WhatsApp number in `lib/site.ts`.
 - Business email and social links are intentionally omitted until verified. Set `NEXT_PUBLIC_CONTACT_EMAIL` to display a verified email; add verified links to `socialLinks` in `lib/site.ts`.
 
-## Enquiry form configuration
+## Contact configuration
 
-The form posts to `/api/enquiry`.
+The contact section uses direct contact channels and does not include an enquiry form.
 
-- If `RESEND_API_KEY`, `ENQUIRY_TO_EMAIL` and `ENQUIRY_FROM_EMAIL` are configured, enquiries are sent by email through Resend.
-- If they are missing, the API returns `503 not_configured` and the form shows a clear fallback: the visitor’s details are preserved and offered as a pre-filled WhatsApp message (and email if `NEXT_PUBLIC_CONTACT_EMAIL` is set). It never fakes a successful submission.
-- The API validates inputs, uses a hidden honeypot field and applies a best-effort in-memory rate limit.
-
-Copy `.env.example` to `.env.local` and set:
+- WhatsApp uses the verified number in `lib/site.ts`.
+- Set `NEXT_PUBLIC_CONTACT_EMAIL` to display a verified business email address and email button.
+- Update the values in `.env.local` (see `.env.example`):
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://your-domain.example
+NEXT_PUBLIC_SITE_URL=https://oneshiftagency.tetea.space
 NEXT_PUBLIC_CONTACT_EMAIL=
-RESEND_API_KEY=
-ENQUIRY_TO_EMAIL=
-ENQUIRY_FROM_EMAIL=
 ```
-
-Resend notes:
-
-- Verify the sending domain in Resend.
-- `ENQUIRY_FROM_EMAIL` must be an address on a verified domain, for example `OneShift Agency <enquiries@your-domain.example>`.
-- `ENQUIRY_TO_EMAIL` accepts one address or a comma-separated list.
-- Secrets are read server-side only and must not be prefixed with `NEXT_PUBLIC_`.
 
 ## Deployment
 
@@ -119,7 +104,7 @@ No deployment has been performed. To deploy on Vercel or any Node host:
 2. Import the project into the host and use `npm run build` as the build command and `npm run start` as the start command.
 3. Add the environment variables above in the host’s project settings.
 4. Point the production domain at the deployment and set `NEXT_PUBLIC_SITE_URL` to the final URL (https, no trailing slash). This drives canonical URLs, Open Graph URLs, sitemap and robots.
-5. Configure Resend and send a test enquiry through the form.
+5. Test the WhatsApp contact link.
 6. Verify the social preview using the Open Graph image endpoint and submit `/sitemap.xml` in Google Search Console.
 7. Test on a real mobile device on a typical mobile connection.
 
@@ -127,7 +112,5 @@ No deployment has been performed. To deploy on Vercel or any Node host:
 
 - Confirm domain ownership and HTTPS.
 - Confirm a verified business email and social profiles, then add them to configuration.
-- Configure Resend (or another email provider) and test the enquiry form end-to-end.
-- Check the contact form fallback with provider credentials absent.
 - Confirm no placeholder or invented details were introduced.
 - Run `npm run lint`, `npm run typecheck` and `npm run build`.
