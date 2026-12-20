@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import ConceptMockup from "@/components/concept-mockup";
+import HorizontalScroll from "@/components/horizontal-scroll";
 import { concepts } from "@/lib/site";
 
 export default function ConceptsSection() {
@@ -19,7 +20,7 @@ export default function ConceptsSection() {
         </p>
       </div>
 
-      <div className="concept-grid">
+      <HorizontalScroll label="What we can build concepts" className="concepts-scroll">
         {concepts.map((concept) => (
           <article className="concept-card reveal" key={concept.id}>
             <div className="concept-visual">
@@ -35,7 +36,7 @@ export default function ConceptsSection() {
             </div>
           </article>
         ))}
-      </div>
+      </HorizontalScroll>
 
       <p className="section-note section-note-dark reveal">
         <span className="note-mark" aria-hidden="true" />

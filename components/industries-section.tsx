@@ -1,4 +1,5 @@
 import Image from "next/image";
+import HorizontalScroll from "@/components/horizontal-scroll";
 import { industries } from "@/lib/site";
 
 function RealEstateVisual() {
@@ -89,7 +90,7 @@ export default function IndustriesSection() {
         </p>
       </div>
 
-      <div className="industry-grid">
+      <HorizontalScroll label="Industries we help" className="industries-scroll">
         {industries.map((industry) => (
           <article className="industry-card reveal" key={industry.name}>
             <div className="industry-media">
@@ -112,7 +113,7 @@ export default function IndustriesSection() {
             </div>
           </article>
         ))}
-      </div>
+      </HorizontalScroll>
 
       <p className="section-note reveal">
         <span className="note-mark" aria-hidden="true" />

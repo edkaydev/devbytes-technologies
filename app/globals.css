@@ -4553,7 +4553,7 @@ ol {
     gap: 14px;
   }
   .project-grid-related {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -4563,7 +4563,45 @@ ol {
     gap: 0;
   }
   .project-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .project-grid-related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .project-card-body,
+  .project-grid-related .project-card-body {
+    padding: 12px 12px 14px;
+  }
+  .project-card-media .status-badge {
+    top: 8px;
+    left: 8px;
+    padding: 4px 7px;
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+  }
+  .project-card-meta,
+  .project-grid-related .project-card-meta {
+    font-size: 8.5px;
+    letter-spacing: 0.06em;
+  }
+  .project-card-title,
+  .project-grid-related .project-card-title {
+    font-size: 1rem;
+    line-height: 1.2;
+    margin: 6px 0;
+  }
+  .project-card-desc,
+  .project-grid-related .project-card-desc {
+    font-size: 12px;
+    line-height: 1.55;
+  }
+  .project-card-arrow {
+    padding-top: 8px;
+  }
+  .projects-empty .button {
+    width: auto;
   }
   .case-overview {
     grid-template-columns: 1fr;
@@ -4632,6 +4670,81 @@ ol {
   }
   .not-found-actions .text-link {
     width: fit-content;
+  }
+}
+
+/* Horizontal scroll sections */
+.h-scroll {
+  position: relative;
+  outline-offset: 4px;
+}
+
+.h-scroll-sticky {
+  display: flex;
+  align-items: center;
+}
+
+.h-scroll-track {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  width: max-content;
+  will-change: transform;
+}
+
+.h-scroll-track > * {
+  flex: 0 0 auto;
+}
+
+.h-scroll-track .reveal {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.h-scroll:not(.is-pinned) {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 107, 53, 0.45) transparent;
+}
+
+.h-scroll:not(.is-pinned) .h-scroll-track {
+  padding-right: 4px;
+}
+
+.h-scroll:not(.is-pinned) .h-scroll-track > * {
+  scroll-snap-align: start;
+}
+
+.h-scroll.is-pinned .h-scroll-sticky {
+  position: sticky;
+  top: 78px;
+  height: calc(100svh - 78px);
+  overflow: hidden;
+}
+
+.industries-scroll .industry-card {
+  width: clamp(250px, 78vw, 360px);
+}
+
+.concepts-scroll .concept-card {
+  width: clamp(280px, 84vw, 420px);
+}
+
+@media (min-width: 961px) {
+  .industries-scroll .industry-card {
+    width: clamp(230px, 23vw, 300px);
+  }
+  .concepts-scroll .concept-card {
+    width: clamp(290px, 26vw, 360px);
+  }
+  .industries-scroll .industry-media {
+    aspect-ratio: 4 / 5;
   }
 }
 
