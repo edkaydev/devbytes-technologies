@@ -1,4 +1,4 @@
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://oneshift.technologies").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://oneshiftagency.tetea.space").replace(/\/$/, "");
 
 export const site = {
   name: "OneShift Agency",
