@@ -2987,6 +2987,56 @@ ol {
   gap: 10px;
 }
 
+/* Generic page hero for top-level pages */
+.page-hero {
+  position: relative;
+  overflow: clip;
+  padding-top: clamp(128px, 12vw, 170px);
+  padding-bottom: clamp(36px, 4.5vw, 64px);
+  border-bottom: 1px solid var(--line);
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(245, 244, 242, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 244, 242, 0.035) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: radial-gradient(ellipse 70% 90% at 25% 25%, black 0%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 90% at 25% 25%, black 0%, transparent 100%);
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 56rem;
+}
+
+.page-hero .section-title {
+  max-width: 14ch;
+  font-size: clamp(2.6rem, 6.4vw, 5.4rem);
+}
+
+.page-hero-lead {
+  margin-top: 24px;
+  max-width: 40rem;
+  font-size: clamp(16px, 1.8vw, 19px);
+  line-height: 1.8;
+  color: #dddbd6;
+}
+
+.page-hero-meta {
+  margin-top: 16px;
+  max-width: 38rem;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--muted-soft);
+}
+
 .projects-hero {
   position: relative;
   overflow: clip;
@@ -4242,6 +4292,9 @@ ol {
 }
 
 @media (max-width: 960px) {
+  .page-hero {
+    padding-top: 124px;
+  }
   .projects-hero {
     padding-top: 124px;
   }

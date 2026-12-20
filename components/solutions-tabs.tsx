@@ -6,7 +6,7 @@ import PillarIcon from "@/components/pillar-icon";
 import { pillars, whatsappUrl } from "@/lib/site";
 import { useTabs } from "@/lib/use-tabs";
 
-export default function SolutionsTabs() {
+export default function SolutionsTabs({ contactHref = "#contact" }: { contactHref?: string }) {
   const { active, getTabProps, getPanelProps } = useTabs(pillars.length, "solutions");
 
   return (
@@ -81,7 +81,7 @@ export default function SolutionsTabs() {
             </div>
 
             <div className="solution-panel-actions">
-              <a className="button button-primary" href="#contact">
+              <a className="button button-primary" href={contactHref}>
                 {pillar.cta.label} <ArrowUpRight size={17} aria-hidden="true" />
               </a>
               <a
