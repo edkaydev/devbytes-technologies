@@ -1,6 +1,6 @@
-# DevBytes Technologies
+# OneShift
 
-Premium dark editorial website starter for DevBytes Technologies.
+Premium dark editorial website starter for OneShift.
 
 ## Run locally
 
