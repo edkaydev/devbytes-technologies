@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import MobileMenu from "@/components/mobile-menu";
@@ -7,12 +8,14 @@ export default function SiteHeader({ homeBase = true }: { homeBase?: boolean }) 
   return (
     <header className="nav-wrap">
       <Link className="brand" href={homeBase ? "#home" : "/"} aria-label="OneShift Agency — home">
-        <span className="brand-mark" aria-hidden="true">
-          O<span>.</span>
-        </span>
-        <span className="brand-name">
-          ONESHIFT<span>AGENCY</span>
-        </span>
+        <Image
+          className="brand-logo"
+          src="/brand/web/oneshift-agency-logo-light.png"
+          alt=""
+          width={481}
+          height={138}
+          priority
+        />
       </Link>
 
       <nav className="desktop-nav" aria-label="Primary">

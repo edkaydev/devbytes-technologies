@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 import { conceptProjectNotice, getProjectBySlug, projectStatusMeta, publishedProjects } from "@/lib/projects";
 import { site } from "@/lib/site";
@@ -5,6 +7,10 @@ import { site } from "@/lib/site";
 export const alt = "OneShift Agency project";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
+
+const logoSrc = `data:image/png;base64,${readFileSync(
+  path.join(process.cwd(), "public/brand/web/oneshift-agency-logo-light.png"),
+).toString("base64")}`;
 
 export default async function ProjectOpengraphImage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -29,27 +35,14 @@ export default async function ProjectOpengraphImage({ params }: { params: Promis
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                width: 56,
-                height: 56,
-                backgroundColor: "#141416",
-                border: "1px solid rgba(245,244,242,0.2)",
-                fontSize: 34,
-                fontWeight: 800,
-              }}
-            >
-              <span>O</span>
-              <span style={{ color: "#FF6B35" }}>.</span>
-            </div>
-            <div style={{ display: "flex", flexDirection: "column" }}>
-              <span style={{ fontSize: 19, fontWeight: 700, letterSpacing: 4 }}>ONESHIFT</span>
-              <span style={{ fontSize: 10, letterSpacing: 6, color: "#FF6B35" }}>AGENCY</span>
-            </div>
+          <div style={{ display: "flex", alignItems: "center" }}>
+            <img
+              alt=""
+              src={logoSrc}
+              width={190}
+              height={55}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div
             style={{

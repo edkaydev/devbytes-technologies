@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { navItems, pillars, sectionHref, site, socialLinks, whatsappMessages, whatsappUrl } from "@/lib/site";
@@ -10,12 +11,14 @@ export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) 
       <div className="footer-top">
         <div className="footer-brand-col">
           <Link className="brand" href={homeBase ? "#home" : "/"} aria-label="OneShift Agency — home">
-            <span className="brand-mark" aria-hidden="true">
-              O<span>.</span>
-            </span>
-            <span className="brand-name">
-              ONESHIFT<span>AGENCY</span>
-            </span>
+            <Image
+              className="brand-logo"
+              src="/brand/web/oneshift-agency-logo-light.png"
+              alt=""
+              width={481}
+              height={138}
+              loading="lazy"
+            />
           </Link>
           <p className="footer-tagline">
             Find the problem.

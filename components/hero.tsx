@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
+import BackgroundVideo from "@/components/background-video";
 import { pillars } from "@/lib/site";
 
 const corners = (
@@ -15,14 +15,11 @@ export default function Hero() {
   return (
     <section className="hero section-shell" aria-labelledby="hero-heading">
       <div className="hero-backdrop" aria-hidden="true">
-        <Image
-          src="/assets/oneshift/hero/business-technology-environment.webp"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          quality={75}
+        <BackgroundVideo
+          src="/OneShift_10s_Commercial.mp4"
+          poster="/assets/oneshift/hero/business-technology-environment.webp"
           className="hero-bg-img"
+          priority
         />
       </div>
       <div className="hero-overlay" aria-hidden="true" />

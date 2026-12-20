@@ -11,6 +11,8 @@ export default function StructuredData() {
         url: siteUrl,
         description: site.description,
         slogan: site.tagline,
+        logo: `${siteUrl}/brand/web/oneshift-agency-logo-light.png`,
+        image: `${siteUrl}/brand/social/oneshift-agency-og-image-1200x630.png`,
         telephone: site.whatsapp.display,
         areaServed: [{ "@type": "Country", name: "Uganda" }],
         address: {

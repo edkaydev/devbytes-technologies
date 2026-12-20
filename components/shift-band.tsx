@@ -1,16 +1,14 @@
-import Image from "next/image";
 import Link from "next/link";
+import BackgroundVideo from "@/components/background-video";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { site, whatsappMessages, whatsappUrl } from "@/lib/site";
 
 export default function ShiftBand({ contactHref = "#contact" }: { contactHref?: string }) {
   return (
     <section className="shift-band" aria-labelledby="shift-heading">
-      <Image
-        src="/assets/oneshift/hero/digital-operations-team.webp"
-        alt=""
-        fill
-        sizes="100vw"
+      <BackgroundVideo
+        src="/assets/videos/video3.mp4"
+        poster="/assets/oneshift/hero/digital-operations-team.webp"
         className="shift-band-bg"
       />
       <div className="shift-band-overlay" aria-hidden="true" />
