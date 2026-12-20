@@ -1,4 +1,4 @@
-import { site, siteUrl } from "@/lib/site";
+import { siteUrl } from "@/lib/site";
 
 export default function AboutStructuredData() {
   const data = {
