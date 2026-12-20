@@ -86,9 +86,6 @@ export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) 
               </li>
             )}
             <li>
-              <Link href={sectionHref("#contact", homeBase)}>Enquiry form</Link>
-            </li>
-            <li>
               <span className="footer-muted">{site.location.display}</span>
             </li>
           </ul>

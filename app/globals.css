@@ -422,36 +422,6 @@ ol {
   width: auto;
 }
 
-.brand-mark {
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.06em;
-  color: var(--paper);
-}
-
-.brand-mark span {
-  color: var(--orange);
-}
-
-.brand-name {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  line-height: 1;
-  color: var(--paper);
-}
-
-.brand-name span {
-  font-size: 8px;
-  font-weight: 600;
-  letter-spacing: 0.34em;
-  color: #a8a6a2;
-}
-
 .desktop-nav {
   display: flex;
   align-items: center;
@@ -1435,12 +1405,6 @@ ol {
   padding-bottom: clamp(44px, 5vw, 80px);
 }
 
-.industry-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
 .industry-card {
   min-width: 0;
 }
@@ -1504,12 +1468,6 @@ ol {
   padding-top: clamp(44px, 5vw, 80px);
   padding-bottom: clamp(44px, 5vw, 80px);
   border-top: 1px solid var(--line);
-}
-
-.concept-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
 }
 
 .concept-card {
@@ -2753,10 +2711,6 @@ ol {
   .flow-node:not(:last-child)::after {
     display: none;
   }
-  .industry-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
 }
 
 @media (max-width: 760px) {
@@ -2788,12 +2742,6 @@ ol {
     display: none;
   }
   .solution-panel-grid {
-    grid-template-columns: 1fr;
-  }
-  .concept-grid {
-    grid-template-columns: 1fr;
-  }
-  .industry-grid {
     grid-template-columns: 1fr;
   }
   .industry-media {
@@ -2909,15 +2857,6 @@ ol {
 }
 
 @media (max-width: 460px) {
-  .brand-name {
-    font-size: 12px;
-  }
-  .brand-name span {
-    font-size: 7px;
-  }
-  .brand-mark {
-    font-size: 26px;
-  }
   .brand-logo {
     height: 36px;
   }
