@@ -177,26 +177,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <dd>{project.name}</dd>
               </div>
               <div>
-                <dt>{isConcept ? "Client / organisation" : "Client or organisation"}</dt>
-                <dd>
-                  {project.client || (isConcept ? "Not applicable — concept demonstration" : "Not disclosed")}
-                </dd>
-              </div>
-              <div>
                 <dt>Industry</dt>
                 <dd>{project.industry}</dd>
               </div>
               <div>
                 <dt>Project status</dt>
                 <dd>{statusMeta.longLabel}</dd>
-              </div>
-              <div>
-                <dt>Project duration</dt>
-                <dd>{project.duration || (isConcept ? "Not applicable — concept demonstration" : "Not recorded")}</dd>
-              </div>
-              <div>
-                <dt>Completion date / year</dt>
-                <dd>{completion || (isConcept ? "Not applicable — concept demonstration" : "Not recorded")}</dd>
               </div>
               <div>
                 <dt>Solution type</dt>
@@ -212,22 +198,43 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                   </ul>
                 </dd>
               </div>
-              <div>
-                <dt>Technologies used</dt>
-                <dd>
-                  {project.technologies.length > 0 ? (
-                    <ul className="case-tags">
-                      {project.technologies.map((technology) => (
-                        <li key={technology}>{technology}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <span className="case-muted">
-                      {isConcept ? "Not claimed — concept demonstration" : "Not specified"}
-                    </span>
-                  )}
-                </dd>
-              </div>
+              {isConcept ? (
+                <div>
+                  <dt>Client, timeline &amp; technologies</dt>
+                  <dd>
+                    <span className="case-muted">Not applicable — concept demonstration</span>
+                  </dd>
+                </div>
+              ) : (
+                <>
+                  <div>
+                    <dt>Client or organisation</dt>
+                    <dd>{project.client || "Not disclosed"}</dd>
+                  </div>
+                  <div>
+                    <dt>Project duration</dt>
+                    <dd>{project.duration || "Not recorded"}</dd>
+                  </div>
+                  <div>
+                    <dt>Completion date / year</dt>
+                    <dd>{completion || "Not recorded"}</dd>
+                  </div>
+                  <div>
+                    <dt>Technologies used</dt>
+                    <dd>
+                      {project.technologies.length > 0 ? (
+                        <ul className="case-tags">
+                          {project.technologies.map((technology) => (
+                            <li key={technology}>{technology}</li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <span className="case-muted">Not specified</span>
+                      )}
+                    </dd>
+                  </div>
+                </>
+              )}
             </dl>
           </section>
 
@@ -399,47 +406,45 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </section>
           )}
 
-          <section className="case-section section-shell section-light" aria-labelledby="stack-heading">
-            <div className="case-section-head reveal">
-              <div>
-                <p className="section-kicker">Services and technologies</p>
-                <h2 id="stack-heading" className="section-title">
-                  The capabilities <span className="muted">behind it.</span>
-                </h2>
+          {(!isConcept || project.technologies.length > 0) && (
+            <section className="case-section section-shell section-light" aria-labelledby="stack-heading">
+              <div className="case-section-head reveal">
+                <div>
+                  <p className="section-kicker">Services and technologies</p>
+                  <h2 id="stack-heading" className="section-title">
+                    The capabilities <span className="muted">behind it.</span>
+                  </h2>
+                </div>
+                <p className="section-lead">
+                  How this project connects to OneShift&apos;s service categories, and the technologies involved where
+                  specified.
+                </p>
               </div>
-              <p className="section-lead">
-                How this project connects to OneShift&apos;s service categories, and the technologies involved where
-                specified.
-              </p>
-            </div>
 
-            <div className="case-stack-grid reveal">
-              <div>
-                <h3>{isConcept ? "OneShift capabilities demonstrated" : "OneShift services provided"}</h3>
-                <ul className="case-tags">
-                  {project.services.map((service) => (
-                    <li key={service}>{service}</li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3>Technologies used</h3>
-                {project.technologies.length > 0 ? (
+              <div className="case-stack-grid reveal">
+                <div>
+                  <h3>OneShift services provided</h3>
                   <ul className="case-tags">
-                    {project.technologies.map((technology) => (
-                      <li key={technology}>{technology}</li>
+                    {project.services.map((service) => (
+                      <li key={service}>{service}</li>
                     ))}
                   </ul>
-                ) : (
-                  <p className="case-muted">
-                    {isConcept
-                      ? "No technology stack is claimed for this concept demonstration."
-                      : "Technologies have not been specified for this project."}
-                  </p>
-                )}
+                </div>
+                <div>
+                  <h3>Technologies used</h3>
+                  {project.technologies.length > 0 ? (
+                    <ul className="case-tags">
+                      {project.technologies.map((technology) => (
+                        <li key={technology}>{technology}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="case-muted">Technologies have not been specified for this project.</p>
+                  )}
+                </div>
               </div>
-            </div>
-          </section>
+            </section>
+          )}
 
           {related.length > 0 && (
             <section className="case-related section-shell section-dark" aria-labelledby="related-heading">

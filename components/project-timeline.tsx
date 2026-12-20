@@ -6,8 +6,8 @@ export default function ProjectTimeline({ project }: { project: Project }) {
       <div className="case-notice">
         <span className="note-mark" aria-hidden="true" />
         <p>
-          No engagement timeline is published for this concept. This is a concept demonstration, not a client project.
-          A timeline will only be added for a real engagement, based on verified project records.
+          No engagement timeline is published for this concept. Timelines are added only for real engagements from
+          verified records.
         </p>
       </div>
     );
