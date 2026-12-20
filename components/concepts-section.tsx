@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import ConceptMockup from "@/components/concept-mockup";
 import { concepts } from "@/lib/site";
 
@@ -27,6 +29,9 @@ export default function ConceptsSection() {
               <p className="concept-label">Concept {concept.number}</p>
               <h3>{concept.title}</h3>
               <p>{concept.copy}</p>
+              <Link className="concept-link" href={`/projects/${concept.slug}`}>
+                View concept <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
             </div>
           </article>
         ))}

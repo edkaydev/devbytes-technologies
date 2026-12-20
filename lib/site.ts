@@ -39,6 +39,7 @@ export const whatsappMessages = {
 export const navItems = [
   { label: "Approach", href: "#approach" },
   { label: "Solutions", href: "#solutions" },
+  { label: "Projects", href: "/projects" },
   { label: "Who We Help", href: "#who-we-help" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
@@ -265,6 +266,7 @@ export type ConceptMock = "acquisition" | "crm" | "platform" | "booking" | "assi
 
 export interface Concept {
   id: ConceptMock;
+  slug: string;
   number: string;
   title: string;
   copy: string;
@@ -273,36 +275,42 @@ export interface Concept {
 export const concepts: Concept[] = [
   {
     id: "acquisition",
+    slug: "customer-acquisition-system",
     number: "01",
     title: "Customer acquisition systems",
     copy: "A connected path from first touch to enquiry — campaigns, landing pages and follow-up working as one.",
   },
   {
     id: "crm",
+    slug: "crm-lead-management",
     number: "02",
     title: "CRM and lead management",
     copy: "One place to capture, organise and follow up on every enquiry, with a clear next step for each lead.",
   },
   {
     id: "platform",
+    slug: "business-management-platform",
     number: "03",
     title: "Business management platforms",
     copy: "A practical platform for the day-to-day work — bookings, customers, tasks and reporting in one place.",
   },
   {
     id: "booking",
+    slug: "booking-reservation-system",
     number: "04",
     title: "Booking and reservation systems",
     copy: "A simple way for customers to book, with availability, confirmations and reminders handled properly.",
   },
   {
     id: "assistant",
+    slug: "ai-customer-assistant",
     number: "05",
     title: "AI customer assistants",
     copy: "An assistant that answers common questions, captures details and hands over to your team when needed.",
   },
   {
     id: "workflow",
+    slug: "workflow-automation",
     number: "06",
     title: "Workflow automation",
     copy: "Repetitive steps between tools — notifications, updates and handovers — running automatically.",
