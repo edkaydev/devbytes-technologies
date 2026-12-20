@@ -1,25 +1,53 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { site, siteUrl } from "@/lib/site";
+
+const defaultTitle = "OneShift Agency — Business Solutions Agency in Uganda";
+const defaultDescription =
+  "OneShift Agency helps businesses in Uganda identify challenges, improve operations and unlock growth through practical growth, systems and AI automation.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://oneshift.technologies"),
-  title: "OneShift — Digital solutions for ambitious businesses",
-  description:
-    "OneShift builds websites, business management systems, automation and data solutions that help businesses save time, simplify operations and work more efficiently.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: defaultTitle,
+    template: `%s | ${site.name}`,
+  },
+  description: defaultDescription,
+  applicationName: site.name,
+  category: "Business",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "OneShift — Your business deserves more time",
-    description:
-      "We build digital solutions that take unnecessary work off your hands, simplify everyday operations and help your business move forward.",
     type: "website",
-    siteName: "OneShift",
+    locale: "en_UG",
+    url: "/",
+    siteName: site.name,
+    title: "OneShift Agency — Find the problem. Build the solution.",
+    description: defaultDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: "OneShift — Your business deserves more time",
-    description:
-      "Digital solutions that simplify operations and help your business move forward.",
+    title: "OneShift Agency — Find the problem. Build the solution.",
+    description: defaultDescription,
   },
-  icons: { icon: "/favicon.svg" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+  icons: {
+    icon: "/favicon.svg",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#09090B",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
