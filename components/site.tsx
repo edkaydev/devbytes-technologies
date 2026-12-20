@@ -10,7 +10,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 const WA_DISPLAY = "+256 746 838 046";
-const WA_LINK = "https://wa.me/256746838046?text=Hello%20DevBytes%20Technologies%2C%20I%27d%20like%20to%20discuss%20a%20project.";
+const WA_LINK = "https://wa.me/256746838046?text=Hello%20OneShift%2C%20I%27d%20like%20to%20discuss%20a%20project.";
 
 const nav = [
   { label: "Home", href: "#home" },
@@ -28,7 +28,7 @@ const services = [
     title: "Website Design & Development",
     lead: "Your website should do more than look good. It should help customers discover your business, understand what you offer and take action.",
     examples: ["Business websites", "E-commerce websites", "Booking websites", "School websites", "Hotel and restaurant websites", "Custom web applications"],
-    image: "/assets/devbytes/website-development/corporate-website-preview.webp",
+    image: "/assets/oneshift/website-development/corporate-website-preview.webp",
     alt: "A premium corporate website homepage displayed on a monitor in a modern office.",
   },
   {
@@ -38,7 +38,7 @@ const services = [
     title: "Business Management Systems",
     lead: "Bring important business operations into one organised system.",
     examples: ["School management systems", "Clinic and hospital management", "Inventory management", "Customer relationship management", "Hotel and booking management", "HR and employee management", "Custom business platforms"],
-    image: "/assets/devbytes/hero/professional-software-dashboard.webp",
+    image: "/assets/oneshift/hero/professional-software-dashboard.webp",
     alt: "A clean business operations dashboard displayed on a desktop monitor.",
   },
   {
@@ -48,7 +48,7 @@ const services = [
     title: "Automation & AI Solutions",
     lead: "Reduce repetitive work and make everyday processes easier to manage.",
     examples: ["Workflow automation", "AI business assistants", "Appointment automation", "Business process integrations", "Automated notifications", "Automated reporting"],
-    image: "/assets/devbytes/hero/digital-workstation.webp",
+    image: "/assets/oneshift/hero/digital-workstation.webp",
     alt: "A modern software workstation with a monitor and laptop on a warm wood desk.",
   },
   {
@@ -58,25 +58,25 @@ const services = [
     title: "Data Analytics & Intelligence",
     lead: "Turn business information into insights that support better decisions.",
     examples: ["Business performance dashboards", "Sales analysis", "Data visualisation", "Reporting systems", "Predictive analytics", "Machine learning solutions"],
-    image: "/assets/devbytes/hero/digital-operations-team.webp",
+    image: "/assets/oneshift/hero/digital-operations-team.webp",
     alt: "A diverse team reviews an operations dashboard in a bright modern office.",
   },
 ];
 
 const industries = [
-  { name: "Salons & beauty", note: "Bookings, client care and a polished online presence.", image: "/assets/devbytes/website-development/salon-website-preview.webp", alt: "A salon website with an elegant haircare image and booking interface on a monitor." },
-  { name: "Education", note: "School websites and systems that keep learning organised.", image: "/assets/devbytes/website-development/school-website-preview.webp", alt: "A school admissions website with campus photography displayed on a laptop." },
-  { name: "Hotels & hospitality", note: "Reservations and guest experiences that feel effortless.", image: "/assets/devbytes/website-development/hotel-website-preview.webp", alt: "A boutique hotel booking website featuring a suite and reservation controls." },
-  { name: "Restaurants", note: "Menus, orders and operations that flow smoothly.", image: "/assets/devbytes/website-development/restaurant-website-preview.webp", alt: "An elegant restaurant digital menu with food photography displayed on a tablet." },
-  { name: "Healthcare", note: "Patient, appointment and clinic workflows made clearer.", image: "/assets/devbytes/hero/efficient-business-environment.webp", alt: "A hotel manager uses a tablet while staff welcome guests in a contemporary lobby." },
-  { name: "Professional services", note: "Credible digital experiences that build trust.", image: "/assets/devbytes/website-development/corporate-website-preview.webp", alt: "A premium corporate website homepage displayed on a monitor in a modern office." },
+  { name: "Salons & beauty", note: "Bookings, client care and a polished online presence.", image: "/assets/oneshift/website-development/salon-website-preview.webp", alt: "A salon website with an elegant haircare image and booking interface on a monitor." },
+  { name: "Education", note: "School websites and systems that keep learning organised.", image: "/assets/oneshift/website-development/school-website-preview.webp", alt: "A school admissions website with campus photography displayed on a laptop." },
+  { name: "Hotels & hospitality", note: "Reservations and guest experiences that feel effortless.", image: "/assets/oneshift/website-development/hotel-website-preview.webp", alt: "A boutique hotel booking website featuring a suite and reservation controls." },
+  { name: "Restaurants", note: "Menus, orders and operations that flow smoothly.", image: "/assets/oneshift/website-development/restaurant-website-preview.webp", alt: "An elegant restaurant digital menu with food photography displayed on a tablet." },
+  { name: "Healthcare", note: "Patient, appointment and clinic workflows made clearer.", image: "/assets/oneshift/hero/efficient-business-environment.webp", alt: "A hotel manager uses a tablet while staff welcome guests in a contemporary lobby." },
+  { name: "Professional services", note: "Credible digital experiences that build trust.", image: "/assets/oneshift/website-development/corporate-website-preview.webp", alt: "A premium corporate website homepage displayed on a monitor in a modern office." },
 ];
 
 const work = [
-  { label: "Business websites", title: "Websites that turn visitors into customers", copy: "Clear, fast, professional web experiences built around real business goals.", image: "/assets/devbytes/website-development/restaurant-website-preview.webp", alt: "An elegant restaurant digital menu with food photography displayed on a tablet." },
-  { label: "Booking platforms", title: "Experiences that make action easy", copy: "From reservations to enquiries, we design digital journeys that feel simple for customers.", image: "/assets/devbytes/website-development/hotel-website-preview.webp", alt: "A boutique hotel booking website featuring a suite and reservation controls." },
-  { label: "Operations systems", title: "One place for the work that matters", copy: "Custom platforms that bring bookings, records, teams and processes together.", image: "/assets/devbytes/hero/professional-software-dashboard.webp", alt: "A clean business operations dashboard displayed on a desktop monitor." },
-  { label: "Analytics dashboards", title: "Insight you can act on", copy: "Dashboards and reporting that make business information useful.", image: "/assets/devbytes/hero/digital-operations-team.webp", alt: "A diverse team reviews an operations dashboard in a bright modern office." },
+  { label: "Business websites", title: "Websites that turn visitors into customers", copy: "Clear, fast, professional web experiences built around real business goals.", image: "/assets/oneshift/website-development/restaurant-website-preview.webp", alt: "An elegant restaurant digital menu with food photography displayed on a tablet." },
+  { label: "Booking platforms", title: "Experiences that make action easy", copy: "From reservations to enquiries, we design digital journeys that feel simple for customers.", image: "/assets/oneshift/website-development/hotel-website-preview.webp", alt: "A boutique hotel booking website featuring a suite and reservation controls." },
+  { label: "Operations systems", title: "One place for the work that matters", copy: "Custom platforms that bring bookings, records, teams and processes together.", image: "/assets/oneshift/hero/professional-software-dashboard.webp", alt: "A clean business operations dashboard displayed on a desktop monitor." },
+  { label: "Analytics dashboards", title: "Insight you can act on", copy: "Dashboards and reporting that make business information useful.", image: "/assets/oneshift/hero/digital-operations-team.webp", alt: "A diverse team reviews an operations dashboard in a bright modern office." },
 ];
 
 const steps = [
@@ -155,9 +155,9 @@ export default function Site() {
       <a className="skip-link" href="#main-content">Skip to content</a>
 
       <header className="nav-wrap">
-        <a className="brand" href="#home" aria-label="DevBytes Technologies home">
-          <span className="brand-mark" aria-hidden="true">D<span>.</span></span>
-          <span className="brand-name">DEVBYTES<span>TECHNOLOGIES</span></span>
+        <a className="brand" href="#home" aria-label="OneShift home">
+          <span className="brand-mark" aria-hidden="true">O<span>.</span></span>
+          <span className="brand-name">ONE<span>SHIFT</span></span>
         </a>
         <nav className="desktop-nav" aria-label="Primary">
           {nav.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
@@ -186,8 +186,8 @@ export default function Site() {
       <div id="main-content">
         {/* HERO */}
         <section className="hero section-shell" aria-label="Introduction">
-          <video className="hero-video" autoPlay loop muted playsInline preload="metadata" poster="/assets/devbytes/hero/business-technology-environment.webp" aria-hidden="true" tabIndex={-1}>
-            <source src="/DevBytes_Technologies_10s_Commercial.mp4" type="video/mp4" />
+          <video className="hero-video" autoPlay loop muted playsInline preload="metadata" poster="/assets/oneshift/hero/business-technology-environment.webp" aria-hidden="true" tabIndex={-1}>
+            <source src="/OneShift_10s_Commercial.mp4" type="video/mp4" />
           </video>
           <div className="hero-overlay" aria-hidden="true" />
           <div className="hero-grid" aria-hidden="true" />
@@ -246,7 +246,7 @@ export default function Site() {
             <div className="problem-media" data-reveal>
               <div className="media-frame media-frame-tall frame-corners">
                 <span className="corner tl" aria-hidden="true" /><span className="corner tr" aria-hidden="true" /><span className="corner bl" aria-hidden="true" /><span className="corner br" aria-hidden="true" />
-                <Image src="/assets/devbytes/hero/efficient-business-environment.webp" alt="A hotel manager uses a tablet while staff welcome guests in a contemporary lobby." fill sizes="(max-width: 900px) 100vw, 46vw" className="media-img" />
+                <Image src="/assets/oneshift/hero/efficient-business-environment.webp" alt="A hotel manager uses a tablet while staff welcome guests in a contemporary lobby." fill sizes="(max-width: 900px) 100vw, 46vw" className="media-img" />
               </div>
             </div>
             <div className="problem-copy" data-reveal>
@@ -352,7 +352,7 @@ export default function Site() {
                   <p className="section-kicker">WHAT WE BUILD</p>
                   <h2 id="work-heading" className="section-title">Built around real<br /><span className="muted">business needs.</span></h2>
                 </div>
-                <p className="section-lead">Examples of the digital experiences and systems DevBytes can create — designed around real business goals, not generic templates.</p>
+                <p className="section-lead">Examples of the digital experiences and systems OneShift can create — designed around real business goals, not generic templates.</p>
               </div>
 
               <div className="h-viewport" aria-label="Solution examples">
@@ -387,7 +387,7 @@ export default function Site() {
               <h2 id="process-heading" className="section-title">A clear process.<br /><span className="muted">Solutions built around you.</span></h2>
               <p className="section-lead">Good technology starts with understanding. We keep the process focused, collaborative and practical from first conversation to launch.</p>
               <div className="process-image">
-                <Image src="/assets/devbytes/hero/digital-operations-team.webp" alt="A diverse team reviews an operations dashboard in a bright modern office." fill sizes="(max-width: 900px) 100vw, 34vw" className="media-img" />
+                <Image src="/assets/oneshift/hero/digital-operations-team.webp" alt="A diverse team reviews an operations dashboard in a bright modern office." fill sizes="(max-width: 900px) 100vw, 34vw" className="media-img" />
               </div>
             </div>
             <div className="steps">
@@ -409,17 +409,17 @@ export default function Site() {
           <div className="about-grid">
             <div className="about-media" data-reveal>
               <div className="media-frame media-frame-tall">
-                <Image src="/assets/devbytes/hero/business-technology-environment.webp" alt="A business founder works in a bright, modern studio with technology integrated naturally." fill sizes="(max-width: 900px) 100vw, 44vw" className="media-img" />
+                <Image src="/assets/oneshift/hero/business-technology-environment.webp" alt="A business founder works in a bright, modern studio with technology integrated naturally." fill sizes="(max-width: 900px) 100vw, 44vw" className="media-img" />
               </div>
               <div className="about-badge">
-                <span className="about-badge-big">D<span>.</span></span>
+                <span className="about-badge-big">O<span>.</span></span>
                 <span className="about-badge-text">Built with care.<br />Built for growth.</span>
               </div>
             </div>
             <div className="about-copy" data-reveal>
-              <p className="section-kicker">ABOUT DEVBYTES</p>
+              <p className="section-kicker">ABOUT ONESHIFT</p>
               <h2 id="about-heading" className="section-title">We believe technology<br />should make work <span className="muted">easier.</span></h2>
-              <p className="lead">At DevBytes Technologies, we believe good software should solve real problems.</p>
+              <p className="lead">At OneShift, we believe good software should solve real problems.</p>
               <p className="body-text">We work with businesses to understand how they operate, identify opportunities for improvement and build digital solutions that make everyday work simpler.</p>
               <p className="body-text">Our focus is practical technology, thoughtful engineering and solutions that create lasting value.</p>
               <div className="about-values">
@@ -435,7 +435,7 @@ export default function Site() {
 
         {/* VIDEO STORYTELLING (video3, above footer) */}
         <section className="story-video" aria-labelledby="story-heading">
-          <video className="story-video-media" autoPlay loop muted playsInline preload="none" poster="/assets/devbytes/hero/digital-workstation.webp" aria-hidden="true" tabIndex={-1}>
+          <video className="story-video-media" autoPlay loop muted playsInline preload="none" poster="/assets/oneshift/hero/digital-workstation.webp" aria-hidden="true" tabIndex={-1}>
             <source src="/assets/videos/video3.mp4" type="video/mp4" />
           </video>
           <div className="story-overlay" aria-hidden="true" />
@@ -478,9 +478,9 @@ export default function Site() {
       <footer className="footer section-shell">
         <div className="footer-top">
           <div className="footer-brand-col">
-            <a className="brand" href="#home" aria-label="DevBytes Technologies home">
-              <span className="brand-mark" aria-hidden="true">D<span>.</span></span>
-              <span className="brand-name">DEVBYTES<span>TECHNOLOGIES</span></span>
+            <a className="brand" href="#home" aria-label="OneShift home">
+              <span className="brand-mark" aria-hidden="true">O<span>.</span></span>
+              <span className="brand-name">ONE<span>SHIFT</span></span>
             </a>
             <p className="footer-tagline">Better systems. Simpler work.<br />More time for what matters.</p>
             <p className="footer-small">A corporate software engineering company building practical digital solutions for ambitious businesses.</p>
@@ -508,7 +508,7 @@ export default function Site() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© 2026 DevBytes Technologies. All rights reserved.</p>
+          <p>© 2026 OneShift. All rights reserved.</p>
           <a className="back-top" href="#home">Back to top <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
       </footer>
