@@ -7,7 +7,7 @@ export default function AboutSection() {
       <div className="about-copy reveal">
         <p className="section-kicker">About OneShift</p>
         <h2 id="about-heading" className="section-title">
-          We believe technology should make business better. <span className="muted">Not more complicated.</span>
+          Technology should make business better. <span className="muted">Not more complicated.</span>
         </h2>
         <p className="lead about-lead">
           That&apos;s why we start by understanding the problem before recommending a solution.
@@ -15,10 +15,6 @@ export default function AboutSection() {
         <p className="body-text about-body">
           {site.name} helps businesses identify challenges, improve operations and unlock growth through practical
           technology-driven solutions.
-        </p>
-        <p className="body-text about-body">
-          We bring business growth, systems and automation together where it makes sense — so improvements are useful,
-          connected and built to last.
         </p>
         <a className="text-link about-link" href="#contact">
           Let&apos;s talk about your business <ArrowUpRight size={17} aria-hidden="true" />
@@ -45,9 +41,8 @@ export default function AboutSection() {
           <p className="about-traits-label">What guides us</p>
           <ul>
             {brandTraits.map((trait) => (
-              <li key={trait.title}>
-                <strong>{trait.title}</strong>
-                <span>{trait.copy}</span>
+              <li key={trait}>
+                <strong>{trait}</strong>
               </li>
             ))}
           </ul>

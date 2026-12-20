@@ -12,12 +12,8 @@ export default function ProblemSection() {
         <div className="problem-intro-copy">
           <p className="lead">Different businesses have different problems.</p>
           <p className="body-text">
-            Some lose leads through slow follow-up. Some are buried in manual work. Some have outgrown the tools they
-            started with.
-          </p>
-          <p className="body-text">
-            We don&apos;t assume every business has every problem. We start by finding out what&apos;s actually holding
-            yours back — then we build the right solution around your needs.
+            Some lose leads through slow follow-up, some are buried in manual work, and some have outgrown their tools.
+            We start by finding out what&apos;s holding yours back — then build around it.
           </p>
         </div>
         <div className="problem-media reveal">

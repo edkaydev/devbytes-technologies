@@ -15,8 +15,7 @@ export default function ConceptsSection() {
           </h2>
         </div>
         <p className="section-lead">
-          A few examples of the kinds of solutions OneShift can design and build — shaped around the problem you need to
-          solve, not a fixed product.
+          Examples of the systems OneShift can build — shaped around the problem you need to solve.
         </p>
       </div>
 

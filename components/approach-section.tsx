@@ -24,7 +24,6 @@ export default function ApproachSection() {
             <div className="step-body">
               <h3>{step.title}</h3>
               <p className="step-copy">{step.copy}</p>
-              <p className="step-detail">{step.detail}</p>
             </div>
           </li>
         ))}

@@ -11,8 +11,8 @@ export default function SolutionsSection() {
           </h2>
         </div>
         <p className="section-lead">
-          Most business problems don&apos;t sit neatly inside one department. We combine growth, systems and automation
-          to solve the problem properly — starting with the simplest approach that works.
+          Most problems don&apos;t sit inside one department. We combine growth, systems and automation — starting with
+          the simplest approach that works.
         </p>
       </div>
 
@@ -20,7 +20,7 @@ export default function SolutionsSection() {
 
       <p className="section-note section-note-dark reveal">
         <span className="note-mark" aria-hidden="true" />
-        We don&apos;t lead with tools. We start with the problem, then choose the approach that solves it.
+        We start with the problem, then choose the simplest approach that solves it.
       </p>
     </section>
   );

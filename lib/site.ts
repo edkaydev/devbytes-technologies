@@ -74,11 +74,11 @@ export const pillars: Pillar[] = [
     name: "Business Growth",
     short: "Attract the right customers and turn interest into action.",
     lead:
-      "We help the right people find your business, understand what you offer and take the next step. That means a clear message, a strong digital presence and a system for turning interest into enquiries.",
+      "We help the right people find your business, understand what you offer and take the next step — with a clear website, focused campaigns and a system for turning interest into enquiries.",
     problems: [
-      "Your website gets visitors but not enough enquiries.",
-      "Leads are followed up late, inconsistently or not at all.",
-      "Marketing activity isn't connected to a clear customer journey.",
+      "Visitors arrive but don't become enquiries.",
+      "Leads wait too long for follow-up.",
+      "Marketing isn't connected to a clear customer journey.",
     ],
     deliverables: [
       "Digital marketing",
@@ -99,11 +99,11 @@ export const pillars: Pillar[] = [
     name: "Business Systems",
     short: "Capture, organise and manage the work that runs your business.",
     lead:
-      "We bring customer information, daily operations and reporting into systems that are easier to use and depend on. Whether that's a new platform or a better way to use existing tools, the goal is the same: less friction and more control.",
+      "We bring customer information, operations and reporting into systems that are easier to use and depend on — whether that means a new platform or a better use of existing tools.",
     problems: [
-      "Customer information is scattered across spreadsheets, chats and inboxes.",
-      "Repetitive manual work slows the team down.",
-      "Management can't see what's happening without chasing updates.",
+      "Customer details are scattered across tools.",
+      "Manual work slows the team down.",
+      "Management chases updates to see performance.",
     ],
     deliverables: [
       "Custom business software",
@@ -124,11 +124,11 @@ export const pillars: Pillar[] = [
     name: "AI & Automation",
     short: "Put repetitive work on autopilot and make information easier to act on.",
     lead:
-      "We use AI and automation where they genuinely save time — answering common questions, following up promptly, moving information between tools and preparing reports. The aim is a faster, more consistent business, not technology for its own sake.",
+      "We use AI and automation where they genuinely save time — answering common questions, following up promptly, moving information between tools and preparing reports.",
     problems: [
-      "Enquiries wait too long for a first response.",
-      "Staff spend hours on repetitive admin and updates.",
-      "Reporting takes time to prepare and is out of date when it's ready.",
+      "Enquiries wait too long for a reply.",
+      "Staff spend hours on repetitive admin.",
+      "Reports are out of date before they're ready.",
     ],
     deliverables: [
       "AI business assistants",
@@ -150,27 +150,27 @@ export interface ProblemItem {
 export const businessProblems: ProblemItem[] = [
   {
     title: "Potential customers are lost through poor follow-up.",
-    copy: "An enquiry comes in, but nobody owns the next step.",
+    copy: "No one owns the next step.",
   },
   {
     title: "Business processes depend on repetitive manual work.",
-    copy: "Skilled people spend their day copying, chasing and updating.",
+    copy: "People spend their day copying and chasing.",
   },
   {
     title: "Customer information is scattered across different platforms.",
-    copy: "Details live in chats, spreadsheets and inboxes — not in one reliable place.",
+    copy: "Details live in chats, spreadsheets and inboxes.",
   },
   {
     title: "Websites generate traffic but fail to convert visitors.",
-    copy: "People visit, but the path to enquiry or purchase isn't clear.",
+    copy: "The path to enquiry isn't clear.",
   },
   {
     title: "Teams use disconnected tools.",
-    copy: "Work moves between systems, and information gets lost in between.",
+    copy: "Information gets lost between systems.",
   },
   {
     title: "Management lacks visibility into business performance.",
-    copy: "Decisions wait on manual reports and incomplete updates.",
+    copy: "Decisions wait on manual reports.",
   },
 ];
 
@@ -189,8 +189,7 @@ export const connectedSteps: ConnectedStep[] = [
     title: "Attract",
     pillar: "Business Growth",
     summary: "Business Growth attracts potential customers.",
-    detail:
-      "A clear website, focused landing pages and campaigns built around the problems your customers are trying to solve.",
+    detail: "A clear website, landing pages and campaigns built around the customer's problem.",
     capabilities: ["Website design and development", "Landing pages", "Digital marketing", "Lead generation"],
   },
   {
@@ -198,8 +197,7 @@ export const connectedSteps: ConnectedStep[] = [
     title: "Capture",
     pillar: "Business Systems",
     summary: "Business Systems capture and organise enquiries.",
-    detail:
-      "Every enquiry lands in one place, with the right details attached and the right person responsible for the next step.",
+    detail: "Enquiries land in one place, with the right details and owner.",
     capabilities: ["Enquiry forms", "CRM implementation", "Booking and reservation systems", "API integrations"],
   },
   {
@@ -207,8 +205,7 @@ export const connectedSteps: ConnectedStep[] = [
     title: "Follow up",
     pillar: "AI & Automation",
     summary: "AI & Automation handles appropriate follow-ups.",
-    detail:
-      "Routine replies, reminders and handovers happen promptly, while your team steps in where human judgement matters.",
+    detail: "Routine replies, reminders and handovers happen promptly; your team handles judgement calls.",
     capabilities: ["WhatsApp automation", "AI customer support", "Workflow automation", "AI business assistants"],
   },
   {
@@ -216,8 +213,7 @@ export const connectedSteps: ConnectedStep[] = [
     title: "Understand",
     pillar: "Business Systems",
     summary: "Reporting helps management understand performance.",
-    detail:
-      "Leads, follow-ups and outcomes become clear enough to act on — so you can see what's working and where to improve.",
+    detail: "Leads, follow-ups and outcomes become clear enough to act on.",
     capabilities: ["Data management", "Automated reporting", "Performance dashboards", "Intelligent business processes"],
   },
 ];
@@ -327,7 +323,6 @@ export interface ApproachStep {
   number: string;
   title: string;
   copy: string;
-  detail: string;
 }
 
 export const approachSteps: ApproachStep[] = [
@@ -335,35 +330,25 @@ export const approachSteps: ApproachStep[] = [
     number: "01",
     title: "Diagnose",
     copy: "Understand the business, its processes and the problem.",
-    detail: "We look at how work actually happens today and agree on what needs to change first.",
   },
   {
     number: "02",
     title: "Design",
     copy: "Develop a practical solution based on the business's needs and budget.",
-    detail: "We define the right scope, the simplest workable approach and clear expectations.",
   },
   {
     number: "03",
     title: "Deliver",
     copy: "Implement, integrate, test and train.",
-    detail: "We build carefully, connect what needs connecting and make sure your team can use it.",
   },
   {
     number: "04",
     title: "Improve",
     copy: "Monitor performance and improve the system where agreed.",
-    detail: "We review what the system is telling you and refine it where there is a clear benefit.",
   },
 ];
 
-export const brandTraits = [
-  { title: "Observant", copy: "We look before we recommend." },
-  { title: "Confident", copy: "We give clear, direct advice." },
-  { title: "Practical", copy: "We build what the business can use." },
-  { title: "Professional", copy: "We take scope, delivery and communication seriously." },
-  { title: "Forward-thinking", copy: "We design for what comes next." },
-];
+export const brandTraits = ["Observant", "Confident", "Practical", "Professional", "Forward-thinking"];
 
 export interface FaqItem {
   question: string;
@@ -374,65 +359,33 @@ export const faqs: FaqItem[] = [
   {
     question: "What does OneShift Agency do?",
     answer:
-      "We are a business solutions agency. We diagnose business challenges and deliver practical technology-driven solutions across business growth, business systems, and AI and automation.",
+      "We are a business solutions agency. We diagnose business challenges and deliver practical technology-driven solutions across growth, systems and automation.",
   },
   {
     question: "What types of businesses do you work with?",
     answer:
-      "We are built to support organisations in hospitality, education, retail and commerce, real estate, professional services, and growing businesses and organisations. The best fit is a business with a real challenge and a willingness to improve how it operates.",
+      "We work with organisations in hospitality, education, retail and commerce, real estate, professional services, and growing businesses. The best fit is a business ready to improve how it operates.",
   },
   {
     question: "Do you build custom business software?",
     answer:
-      "Yes. We design and build custom systems when an off-the-shelf tool does not fit how your business works, including management platforms, booking systems, customer portals and internal tools.",
-  },
-  {
-    question: "Can you improve an existing business system?",
-    answer:
-      "Yes. We can review an existing website, platform or workflow, identify what is limiting it, and improve or integrate it where practical. If a rebuild is the better option, we will explain why.",
+      "Yes. We build custom platforms when an off-the-shelf tool does not fit how your business works — including management, booking and customer systems.",
   },
   {
     question: "Do you implement existing CRM platforms?",
     answer:
-      "Yes. We can implement, configure and connect existing CRM platforms, and build a custom lead-management workflow where an existing platform is not the right fit.",
+      "Yes. We can implement, configure and connect existing CRM platforms, or build a simpler lead-management workflow where that fits better.",
   },
   {
     question: "Can you automate WhatsApp and customer follow-ups?",
     answer:
-      "Yes, where it makes sense. We can set up WhatsApp automation, enquiry routing, reminders and follow-up sequences. We do not automate everything for the sake of it — human judgement still matters in many conversations.",
+      "Yes, where it makes sense. We can set up WhatsApp automation, enquiry routing, reminders and follow-up sequences, with human handover where judgement matters.",
   },
   {
     question: "How much do your services cost?",
     answer:
-      "Every engagement is scoped around the problem, the solution and your budget. After we understand what you need, we provide a clear scope and proposal before work begins. We will not recommend more than the problem requires.",
+      "Every engagement is scoped around the problem, solution and budget. We provide a clear scope and proposal before work begins, and never recommend more than the problem requires.",
   },
-  {
-    question: "How does the engagement process work?",
-    answer:
-      "We follow four stages: Diagnose, Design, Deliver and Improve. We start by understanding your business and the problem, agree on a practical approach, implement and test the solution, then monitor and improve it where agreed.",
-  },
-  {
-    question: "Do you provide ongoing support?",
-    answer:
-      "Yes. Ongoing support, maintenance and improvement can be agreed as part of an engagement. The level of support is defined in the scope so expectations are clear from the start.",
-  },
-];
-
-export const businessTypeOptions = [
-  "Hospitality",
-  "Education",
-  "Retail and commerce",
-  "Real estate",
-  "Professional services",
-  "Growing business or organisation",
-  "Other",
-];
-
-export const helpAreaOptions = [
-  "Business Growth",
-  "Business Systems",
-  "AI & Automation",
-  "Not sure yet",
 ];
 
 export const socialLinks: { label: string; href: string }[] = [];

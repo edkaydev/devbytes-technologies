@@ -11,8 +11,8 @@ export default function ConnectedSection() {
           </h2>
         </div>
         <p className="section-lead">
-          A single business goal rarely needs a single service. Here&apos;s how OneShift combines capabilities around
-          one objective — instead of handing you isolated services that don&apos;t talk to each other.
+          A single goal rarely needs a single service. Here&apos;s how OneShift combines capabilities around one
+          objective.
         </p>
       </div>
 
@@ -20,8 +20,7 @@ export default function ConnectedSection() {
 
       <p className="section-note section-note-dark reveal">
         <span className="note-mark" aria-hidden="true" />
-        The right mix depends on your business. We diagnose before we recommend — and deliver connected systems, not
-        isolated services.
+        The right mix depends on your business. We diagnose first, then deliver connected systems.
       </p>
     </section>
   );
