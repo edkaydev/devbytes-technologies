@@ -62,6 +62,8 @@ export interface Pillar {
   problems: string[];
   deliverables: string[];
   cta: { label: string; message: string };
+  image?: string;
+  alt?: string;
 }
 
 export const pillars: Pillar[] = [
@@ -87,6 +89,8 @@ export const pillars: Pillar[] = [
       "Customer acquisition systems",
     ],
     cta: { label: "Discuss a growth system", message: whatsappMessages.growth },
+    image: "/assets/oneshift/solutions/growth.webp",
+    alt: "A team reviewing a website experience together on a laptop in a bright modern office.",
   },
   {
     id: "systems",
@@ -110,6 +114,8 @@ export const pillars: Pillar[] = [
       "Data management and reporting",
     ],
     cta: { label: "Discuss a business system", message: whatsappMessages.systems },
+    image: "/assets/oneshift/solutions/systems.webp",
+    alt: "A business professional reviewing organised digital records on a laptop in a modern office.",
   },
   {
     id: "automation",

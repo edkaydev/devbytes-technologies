@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { businessProblems } from "@/lib/site";
 
 export default function ProblemSection() {
@@ -18,6 +19,17 @@ export default function ProblemSection() {
             We don&apos;t assume every business has every problem. We start by finding out what&apos;s actually holding
             yours back — then we build the right solution around your needs.
           </p>
+        </div>
+        <div className="problem-media reveal">
+          <div className="problem-frame">
+            <Image
+              src="/assets/oneshift/sections/problem-context.webp"
+              alt="A business owner reviewing notes and paperwork beside a laptop, reflecting the manual and scattered work many businesses face."
+              fill
+              sizes="(max-width: 1180px) 100vw, 42vw"
+              className="media-img"
+            />
+          </div>
         </div>
       </div>
 

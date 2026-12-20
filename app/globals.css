@@ -913,8 +913,7 @@ ol {
 }
 
 .problem-intro {
-  position: sticky;
-  top: 118px;
+  position: static;
 }
 
 .problem-intro .section-title {
@@ -927,6 +926,23 @@ ol {
 
 .problem-intro-copy .body-text {
   margin-top: 16px;
+}
+
+.problem-media {
+  margin-top: 30px;
+  max-width: 640px;
+}
+
+.problem-frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+  background: #d9d7d2;
+}
+
+.problem-frame .media-img {
+  object-fit: cover;
 }
 
 .problem-list {
@@ -1068,19 +1084,81 @@ ol {
 }
 
 .solution-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  gap: clamp(24px, 3.5vw, 48px);
+  align-items: start;
   margin-top: 20px;
   padding: clamp(24px, 3.4vw, 44px);
   border: 1px solid var(--line);
   background: var(--bg-elev);
 }
 
+.solution-panel-media {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0c0c0e;
+}
+
+.solution-panel-media .media-img {
+  object-fit: cover;
+}
+
+.solution-panel-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  text-align: center;
+  background-image:
+    linear-gradient(rgba(245, 244, 242, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 244, 242, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  color: var(--muted);
+}
+
+.solution-panel-fallback svg {
+  color: var(--orange);
+}
+
+.solution-panel-fallback-num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--orange);
+}
+
+.solution-panel-fallback strong {
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--paper);
+}
+
+.solution-panel-fallback > span:last-child {
+  max-width: 18rem;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted-soft);
+}
+
+.solution-panel-content {
+  min-width: 0;
+}
+
 .solution-panel-head {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(20px, 4vw, 56px);
-  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
   border-bottom: 1px solid var(--line);
-  align-items: start;
+  align-items: flex-start;
 }
 
 .solution-panel-kicker {
@@ -1112,9 +1190,9 @@ ol {
 
 .solution-panel-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: clamp(20px, 4vw, 56px);
-  padding: 30px 0;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 24px 0;
 }
 
 .solution-subhead {
@@ -2893,9 +2971,16 @@ ol {
     grid-area: arrow;
     align-self: center;
   }
+  .solution-panel {
+    grid-template-columns: 1fr;
+  }
+  .solution-panel-media {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+    max-height: 420px;
+  }
   .solution-panel-head,
   .flow-panel-head {
-    grid-template-columns: 1fr;
     gap: 18px;
   }
   .flow-diagram {
