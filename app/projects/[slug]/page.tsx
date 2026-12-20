@@ -8,6 +8,7 @@ import ProjectTimeline from "@/components/project-timeline";
 import ProjectGallery from "@/components/project-gallery";
 import ProjectCard from "@/components/project-card";
 import ProjectCta from "@/components/project-cta";
+import ProjectStructuredData from "@/components/project-structured-data";
 import {
   conceptProjectNotice,
   getProjectBySlug,
@@ -48,6 +49,7 @@ export async function generateMetadata({
     alternates: {
       canonical: path,
     },
+    keywords: [project.name, project.industry, project.solutionType, ...project.services, "OneShift Agency"],
     openGraph: {
       type: "article",
       locale: "en_UG",
@@ -463,6 +465,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       </main>
 
       <SiteFooter homeBase={false} />
+      <ProjectStructuredData project={project} />
     </div>
   );
 }

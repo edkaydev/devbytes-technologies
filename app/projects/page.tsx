@@ -3,6 +3,7 @@ import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import ProjectsExplorer from "@/components/projects-explorer";
 import ShiftBand from "@/components/shift-band";
+import ProjectsStructuredData from "@/components/projects-structured-data";
 import { projectStatusOrder, projectStatusMeta, publishedProjects } from "@/lib/projects";
 
 export const metadata: Metadata = {
@@ -11,6 +12,16 @@ export const metadata: Metadata = {
     "Explore how OneShift Agency approaches business challenges, develops solutions and delivers practical technology — including clearly labelled concept demonstrations.",
   alternates: {
     canonical: "/projects",
+  },
+  keywords: [
+    "OneShift Agency projects",
+    "business solutions projects Uganda",
+    "business systems case studies",
+    "AI automation concepts",
+  ],
+  robots: {
+    index: true,
+    follow: true,
   },
   openGraph: {
     type: "website",
@@ -114,6 +125,7 @@ export default function ProjectsPage() {
         <ShiftBand contactHref="/#contact" />
       </main>
       <SiteFooter homeBase={false} />
+      <ProjectsStructuredData />
     </div>
   );
 }
