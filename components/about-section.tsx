@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { brandTraits, site } from "@/lib/site";
 
-export default function AboutSection() {
+export default function AboutSection({ contactHref = "#contact" }: { contactHref?: string }) {
   return (
     <section id="about" className="about section-shell section-dark" aria-labelledby="about-heading">
       <div className="about-copy reveal">
@@ -16,7 +16,7 @@ export default function AboutSection() {
           {site.name} helps businesses identify challenges, improve operations and unlock growth through practical
           technology-driven solutions.
         </p>
-        <a className="text-link about-link" href="#contact">
+        <a className="text-link about-link" href={contactHref}>
           Let&apos;s talk about your business <ArrowUpRight size={17} aria-hidden="true" />
         </a>
       </div>
