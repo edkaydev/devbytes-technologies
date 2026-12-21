@@ -18,7 +18,7 @@ export default function PrivacyPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content" className="legal section-shell section-dark">
         <div className="legal-inner">
           <p className="section-kicker">Legal</p>
@@ -67,8 +67,8 @@ export default function PrivacyPage() {
               <p>
                 You can ask us to correct or delete the information you have shared, or ask what we hold about you, by
                 contacting us through the details on the{" "}
-                <Link className="legal-link" href="/#contact">
-                  contact section
+                <Link className="legal-link" href="/contact">
+                  contact page
                 </Link>
                 . If you are not comfortable sharing details through this website, you can contact us directly on
                 WhatsApp at {site.whatsapp.display}.
@@ -77,7 +77,7 @@ export default function PrivacyPage() {
           </div>
         </div>
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
     </div>
   );
 }

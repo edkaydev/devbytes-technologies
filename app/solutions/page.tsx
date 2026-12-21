@@ -64,7 +64,7 @@ export default function SolutionsPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content">
         <section className="page-hero section-shell" aria-labelledby="solutions-hero-heading">
           <div className="page-hero-inner">
@@ -87,7 +87,7 @@ export default function SolutionsPage() {
         <ConnectedSection />
         <ShiftBand contactHref="/contact" />
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
       <SolutionsStructuredData />
     </div>
   );

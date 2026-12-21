@@ -1,16 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { navItems, pillars, sectionHref, site, socialLinks, whatsappMessages, whatsappUrl } from "@/lib/site";
+import { navItems, pillars, site, socialLinks, whatsappMessages, whatsappUrl } from "@/lib/site";
 
-export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) {
+export default function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
     <footer className="footer section-shell">
       <div className="footer-top">
         <div className="footer-brand-col">
-          <Link className="brand" href={homeBase ? "#home" : "/"} aria-label="OneShift Agency — home">
+          <Link className="brand" href="/" aria-label="OneShift Agency — home">
             <Image
               className="brand-logo"
               src="/brand/web/oneshift-agency-logo-light.png"
@@ -45,11 +45,11 @@ export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) 
           <ul>
             {navItems.map((item) => (
               <li key={item.href}>
-                <Link href={sectionHref(item.href, homeBase)}>{item.label}</Link>
+                <Link href={item.href}>{item.label}</Link>
               </li>
             ))}
             <li>
-              <Link href={sectionHref("#faq", homeBase)}>FAQ</Link>
+              <Link href="/faq">FAQ</Link>
             </li>
           </ul>
         </div>
@@ -59,7 +59,7 @@ export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) 
           <ul>
             {pillars.map((pillar) => (
               <li key={pillar.id}>
-                <Link href={sectionHref("#solutions", homeBase)}>{pillar.name}</Link>
+                <Link href="/solutions">{pillar.name}</Link>
               </li>
             ))}
           </ul>
@@ -98,7 +98,7 @@ export default function SiteFooter({ homeBase = true }: { homeBase?: boolean }) 
         </p>
         <div className="footer-legal">
           <Link href="/privacy">Privacy Policy</Link>
-          <Link className="back-top" href={homeBase ? "#home" : "/"}>
+          <Link className="back-top" href="/#home">
             Back to top <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
         </div>

@@ -40,11 +40,6 @@ export default function ProblemSection() {
           </article>
         ))}
       </div>
-
-      <p className="section-note reveal">
-        <span className="note-mark" aria-hidden="true" />
-        Not every business has every problem. That&apos;s why diagnosis comes first.
-      </p>
     </section>
   );
 }

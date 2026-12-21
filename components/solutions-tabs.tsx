@@ -6,7 +6,7 @@ import PillarIcon from "@/components/pillar-icon";
 import { pillars, whatsappUrl } from "@/lib/site";
 import { useTabs } from "@/lib/use-tabs";
 
-export default function SolutionsTabs({ contactHref = "#contact" }: { contactHref?: string }) {
+export default function SolutionsTabs({ contactHref = "/contact" }: { contactHref?: string }) {
   const { active, getTabProps, getPanelProps } = useTabs(pillars.length, "solutions");
 
   return (

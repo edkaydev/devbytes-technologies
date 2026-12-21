@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { faqs } from "@/lib/site";
 
-export default function FaqSection({ contactHref = "#contact" }: { contactHref?: string }) {
+export default function FaqSection({ contactHref = "/contact" }: { contactHref?: string }) {
   return (
     <section id="faq" className="faq section-shell section-light" aria-labelledby="faq-heading">
       <div className="faq-intro reveal">

@@ -37,18 +37,13 @@ export const whatsappMessages = {
 } as const;
 
 export const navItems = [
-  { label: "Approach", href: "#approach" },
-  { label: "Solutions", href: "#solutions" },
+  { label: "Approach", href: "/approach" },
+  { label: "Solutions", href: "/solutions" },
   { label: "Projects", href: "/projects" },
-  { label: "Who We Help", href: "#who-we-help" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Who We Help", href: "/who-we-help" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ] as const;
-
-export function sectionHref(hash: string, homeBase = true) {
-  if (hash.startsWith("/")) return hash;
-  return homeBase ? hash : `/${hash}`;
-}
 
 export type PillarIcon = "growth" | "systems" | "automation";
 

@@ -68,7 +68,7 @@ export default function ProjectsPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content">
         <section className="projects-hero section-shell section-dark" aria-labelledby="projects-heading">
           <div className="projects-hero-grid">
@@ -122,9 +122,9 @@ export default function ProjectsPage() {
           </p>
         </section>
 
-        <ShiftBand contactHref="/#contact" />
+        <ShiftBand contactHref="/contact" />
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
       <ProjectsStructuredData />
     </div>
   );

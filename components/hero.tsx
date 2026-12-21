@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import BackgroundVideo from "@/components/background-video";
 import { pillars } from "@/lib/site";
@@ -41,12 +42,12 @@ export default function Hero() {
             technology to work so your business can operate smarter and grow.
           </p>
           <div className="hero-actions hero-animate hero-animate-5">
-            <a className="button button-primary" href="#contact">
+            <Link className="button button-primary" href="/contact">
               Let&apos;s Solve a Problem <ArrowUpRight size={17} aria-hidden="true" />
-            </a>
-            <a className="text-link" href="#solutions">
+            </Link>
+            <Link className="text-link" href="/solutions">
               Explore Our Solutions <ArrowDownRight size={17} aria-hidden="true" />
-            </a>
+            </Link>
           </div>
           <div className="hero-proof frame-corners hero-animate hero-animate-6">
             {corners}

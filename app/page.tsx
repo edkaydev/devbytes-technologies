@@ -2,15 +2,9 @@ import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import Hero from "@/components/hero";
 import ProblemSection from "@/components/problem-section";
-import SolutionsSection from "@/components/solutions-section";
-import ConnectedSection from "@/components/connected-section";
-import IndustriesSection from "@/components/industries-section";
-import ConceptsSection from "@/components/concepts-section";
-import ApproachSection from "@/components/approach-section";
-import AboutSection from "@/components/about-section";
+import SolutionsOverview from "@/components/solutions-overview";
+import SelectedProjects from "@/components/selected-projects";
 import ShiftBand from "@/components/shift-band";
-import FaqSection from "@/components/faq-section";
-import ContactSection from "@/components/contact-section";
 import StructuredData from "@/components/structured-data";
 
 export default function Home() {
@@ -23,15 +17,9 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <ProblemSection />
-        <SolutionsSection />
-        <ConnectedSection />
-        <IndustriesSection />
-        <ConceptsSection />
-        <ApproachSection />
-        <AboutSection />
-        <ShiftBand />
-        <FaqSection />
-        <ContactSection />
+        <SolutionsOverview />
+        <SelectedProjects />
+        <ShiftBand contactHref="/contact" />
       </main>
       <SiteFooter />
       <StructuredData />

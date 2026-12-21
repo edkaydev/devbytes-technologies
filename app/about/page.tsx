@@ -62,7 +62,7 @@ export default function AboutPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content">
         <section className="page-hero section-shell" aria-labelledby="about-hero-heading">
           <div className="page-hero-inner">
@@ -83,7 +83,7 @@ export default function AboutPage() {
         <AboutSection contactHref="/contact" />
         <ShiftBand contactHref="/contact" />
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
       <AboutStructuredData />
     </div>
   );

@@ -61,7 +61,7 @@ export default function WhoWeHelpPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content">
         <section className="page-hero section-shell" aria-labelledby="who-hero-heading">
           <div className="page-hero-inner">
@@ -81,7 +81,7 @@ export default function WhoWeHelpPage() {
         <IndustriesSection />
         <ShiftBand contactHref="/contact" />
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
     </div>
   );
 }

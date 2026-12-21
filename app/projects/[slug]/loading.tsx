@@ -4,7 +4,7 @@ import SiteFooter from "@/components/site-footer";
 export default function ProjectLoading() {
   return (
     <div className="site">
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main
         id="main-content"
         className="page-loading section-shell section-dark"
@@ -19,7 +19,7 @@ export default function ProjectLoading() {
           <div className="loading-hero" />
         </div>
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
     </div>
   );
 }

@@ -3,7 +3,7 @@ import BackgroundVideo from "@/components/background-video";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { site, whatsappMessages, whatsappUrl } from "@/lib/site";
 
-export default function ShiftBand({ contactHref = "#contact" }: { contactHref?: string }) {
+export default function ShiftBand({ contactHref = "/contact" }: { contactHref?: string }) {
   return (
     <section className="shift-band" aria-labelledby="shift-heading">
       <BackgroundVideo

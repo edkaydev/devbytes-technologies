@@ -86,7 +86,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
 
       <main id="main-content">
         <article className="case-study">
@@ -469,7 +469,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </article>
       </main>
 
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
       <ProjectStructuredData project={project} />
     </div>
   );

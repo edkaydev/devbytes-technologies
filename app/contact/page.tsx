@@ -54,7 +54,7 @@ export default function ContactPage() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content">
         <section className="page-hero section-shell" aria-labelledby="contact-hero-heading">
           <div className="page-hero-inner">
@@ -70,7 +70,7 @@ export default function ContactPage() {
 
         <ContactSection />
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
       <ContactStructuredData />
     </div>
   );

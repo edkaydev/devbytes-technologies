@@ -10,7 +10,7 @@ export default function ProjectCta() {
         <p>
           Let&apos;s understand what&apos;s holding your business back and explore a solution that works.
         </p>
-        <Link className="button button-primary" href="/#contact">
+        <Link className="button button-primary" href="/contact">
           Start a Conversation <ArrowUpRight size={17} aria-hidden="true" />
         </Link>
       </div>

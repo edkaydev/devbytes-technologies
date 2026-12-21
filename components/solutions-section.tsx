@@ -1,6 +1,6 @@
 import SolutionsTabs from "@/components/solutions-tabs";
 
-export default function SolutionsSection({ contactHref = "#contact" }: { contactHref?: string }) {
+export default function SolutionsSection({ contactHref = "/contact" }: { contactHref?: string }) {
   return (
     <section id="solutions" className="solutions section-shell section-dark" aria-labelledby="solutions-heading">
       <div className="section-heading reveal">

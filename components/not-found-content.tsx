@@ -15,7 +15,7 @@ export default function NotFoundPage({
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader homeBase={false} />
+      <SiteHeader />
       <main id="main-content" className="not-found section-shell section-dark">
         <div className="not-found-inner">
           <p className="section-kicker">404</p>
@@ -31,7 +31,7 @@ export default function NotFoundPage({
           </div>
         </div>
       </main>
-      <SiteFooter homeBase={false} />
+      <SiteFooter />
     </div>
   );
 }

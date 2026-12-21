@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { navItems, sectionHref, site, whatsappMessages, whatsappUrl } from "@/lib/site";
+import { navItems, site, whatsappMessages, whatsappUrl } from "@/lib/site";
 
-export default function MobileMenu({ homeBase = true }: { homeBase?: boolean }) {
+export default function MobileMenu() {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLElement>(null);
@@ -48,12 +48,12 @@ export default function MobileMenu({ homeBase = true }: { homeBase?: boolean }) 
       {open && (
         <nav ref={panelRef} id="mobile-nav" className="mobile-panel" aria-label="Mobile navigation">
           {navItems.map((item) => (
-            <Link key={item.href} href={sectionHref(item.href, homeBase)} onClick={close}>
+            <Link key={item.href} href={item.href} onClick={close}>
               <span>{item.label}</span>
               <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           ))}
-          <Link className="mobile-panel-cta" href={sectionHref("#contact", homeBase)} onClick={close}>
+          <Link className="mobile-panel-cta" href="/contact" onClick={close}>
             <span>Let&apos;s Talk</span>
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>

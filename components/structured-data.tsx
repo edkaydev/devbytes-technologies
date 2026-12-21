@@ -1,4 +1,4 @@
-import { faqs, pillars, site, siteUrl } from "@/lib/site";
+import { pillars, site, siteUrl } from "@/lib/site";
 
 export default function StructuredData() {
   const data = {
@@ -51,18 +51,6 @@ export default function StructuredData() {
         description: site.description,
         inLanguage: "en",
         publisher: { "@id": `${siteUrl}/#organization` },
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${siteUrl}/#faq`,
-        mainEntity: faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
       },
     ],
   };
